@@ -4,7 +4,7 @@ You can Clone or Download merlin using **Clone or download** button on project's
 [TODO: IMAGE]
 
 ## Installation
-You need to install **Visual studio 2017** with **.NET Desktop Development** feature
+You need to install **Visual studio 2017** (Community edition is enough) with **.NET Desktop Development** feature
 [TODO: IMAGE]
 
 ## Setup
