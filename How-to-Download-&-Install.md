@@ -1,5 +1,7 @@
 ## Download
-You can Clone or Download merlin using **Clone or download** button, or by clicking on this [link](https://github.com/klukule/merlin/archive/development.zip)
+You can Clone or Download merlin using **Clone or download** button on project's main page, or by clicking on this [link](https://github.com/klukule/merlin/archive/development.zip)
+
+[TODO: IMAGE]
 
 ## Installation
 You need to install **Visual studio 2017** with **.NET Desktop Development** feature
