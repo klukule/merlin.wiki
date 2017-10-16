@@ -17,4 +17,4 @@ Now all you need to do is open .sln file in `merlin-master\Albion`. Once you ope
 ![Context menu](https://www.klukule.eu/static/merlin_guides/download_and_install/03.png)
 
 If you get **Build successfull** you are ready to launch albion and start using our bot.
-If you didn't successully built merlin, then check if you coppied DLLs to right folder and try contacting us on Discord.
+If you didn't successully built merlin, then check if you coppied DLLs to the right folder and try askin for help on Discord.
